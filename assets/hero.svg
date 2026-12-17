@@ -1,0 +1,88 @@
+<svg width="1600" height="620" viewBox="0 0 1600 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#030609"/>
+      <stop offset="1" stop-color="#080F18"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity=".08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1190 250) rotate(90) scale(300 390)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#030609" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="microgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#334155" stroke-opacity=".18" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="620" fill="url(#bg)"/>
+  <rect width="1600" height="620" fill="url(#microgrid)"/>
+  <rect width="1600" height="620" fill="url(#glow)"/>
+
+  <!-- Perspective construction grid -->
+  <g stroke="#2563EB" stroke-opacity=".25" stroke-width="1">
+    <path d="M760 300L-80 620M820 300L180 620M880 300L420 620M940 300L650 620M1000 300L880 620M1060 300L1110 620M1120 300L1350 620M1180 300L1590 620M1240 300L1740 620"/>
+    <path d="M0 355H1600M0 405H1600M0 465H1600M0 535H1600M0 615H1600"/>
+  </g>
+  <g stroke="#67E8F9" stroke-opacity=".12">
+    <path d="M0 300H1600M0 120H1600M1280 0V620M1450 0V620"/>
+  </g>
+
+  <!-- Architectural frame -->
+  <path d="M930 86H1460V510H1040L930 400V86Z" stroke="url(#line)" stroke-width="1.2"/>
+  <path d="M970 126H1418V470H1057L970 383V126Z" stroke="#64748B" stroke-opacity=".32" stroke-dasharray="4 8"/>
+  <path d="M930 86L1040 196H1460M1040 196V510" stroke="#67E8F9" stroke-opacity=".35"/>
+  <path d="M1040 196L1460 196" stroke="#67E8F9" stroke-opacity=".2"/>
+
+  <!-- Orbital geometry -->
+  <ellipse cx="1215" cy="292" rx="188" ry="118" transform="rotate(-28 1215 292)" stroke="#67E8F9" stroke-opacity=".42"/>
+  <ellipse cx="1215" cy="292" rx="140" ry="210" transform="rotate(48 1215 292)" stroke="#3B82F6" stroke-opacity=".42"/>
+  <circle cx="1215" cy="292" r="76" stroke="#67E8F9" stroke-opacity=".38"/>
+  <circle cx="1215" cy="292" r="5" fill="#67E8F9"/>
+  <circle cx="1051" cy="205" r="4" fill="#67E8F9"/>
+  <circle cx="1362" cy="386" r="4" fill="#3B82F6"/>
+  <circle cx="1297" cy="104" r="3" fill="#67E8F9"/>
+  <path d="M1215 206V378M1129 292H1301" stroke="#67E8F9" stroke-opacity=".25" stroke-dasharray="3 7"/>
+  <circle cx="1215" cy="292" r="118" stroke="#67E8F9" stroke-opacity=".08" filter="url(#soft)"/>
+
+  <!-- Node network -->
+  <g stroke="#67E8F9" stroke-opacity=".5" stroke-width="1">
+    <path d="M1030 150L1120 185L1190 128L1297 104L1390 170L1362 260L1450 330L1362 386L1260 450L1150 405L1051 350L1030 150Z"/>
+    <path d="M1120 185L1150 405M1190 128L1260 450M1390 170L1051 350M1362 260L1150 405"/>
+  </g>
+  <g fill="#67E8F9">
+    <circle cx="1030" cy="150" r="3"/><circle cx="1120" cy="185" r="3"/>
+    <circle cx="1190" cy="128" r="3"/><circle cx="1390" cy="170" r="3"/>
+    <circle cx="1450" cy="330" r="3"/><circle cx="1260" cy="450" r="3"/>
+    <circle cx="1150" cy="405" r="3"/><circle cx="1051" cy="350" r="3"/>
+  </g>
+
+  <!-- Identity -->
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="112" y="104" fill="#67E8F9" font-size="12" letter-spacing="4">SOFTWARE ENGINEERING / PORTFOLIO 001</text>
+    <path d="M112 126H430" stroke="#67E8F9" stroke-opacity=".55"/>
+    <text x="108" y="230" fill="#F8FAFC" font-size="68" font-weight="600" letter-spacing="-2">Engineering</text>
+    <text x="108" y="306" fill="#F8FAFC" font-size="68" font-weight="600" letter-spacing="-2">digital experiences.</text>
+    <text x="112" y="382" fill="#67E8F9" font-size="22" font-weight="500" letter-spacing="1">IMANOL PERALTA</text>
+    <text x="112" y="416" fill="#94A3B8" font-size="16" letter-spacing="1.4">SOFTWARE DEVELOPER  /  FULL-STACK DEVELOPMENT</text>
+    <path d="M112 466H470" stroke="#1E293B"/>
+    <text x="112" y="500" fill="#64748B" font-size="11" letter-spacing="2">BASED IN ARGENTINA</text>
+    <text x="112" y="536" fill="#64748B" font-size="11" letter-spacing="2">DESIGN · ENGINEERING · CONTINUOUS LEARNING</text>
+    <text x="1480" y="568" fill="#475569" font-size="10" text-anchor="end" letter-spacing="2">FIG. 01 — DIGITAL SYSTEMS</text>
+  </g>
+
+  <!-- Coordinate annotations -->
+  <g font-family="monospace" font-size="9" fill="#67E8F9" fill-opacity=".7">
+    <text x="1468" y="82">X: 08.42</text>
+    <text x="1468" y="98">Y: 03.17</text>
+    <text x="948" y="548">NODE / 08</text>
+    <text x="1370" y="492">VECTOR FIELD</text>
+  </g>
+  <path d="M0 590H1600" stroke="#1E293B"/>
+  <path d="M112 590H250" stroke="#67E8F9" stroke-width="2"/>
+</svg>
