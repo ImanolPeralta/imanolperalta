@@ -112,7 +112,7 @@ A compact view of public environments. Only mark a project **ONLINE** after conf
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/67e8f9/REPLACE_WITH_USERNAME" alt="GitHub contribution calendar for REPLACE_WITH_USERNAME" width="100%" />
+<img src="https://ghchart.rshah.org/67e8f9/imanolperalta" alt="GitHub contribution calendar for imanolperalta" width="100%" />
 
 </div>
 
