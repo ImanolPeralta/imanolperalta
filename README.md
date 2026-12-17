@@ -126,7 +126,7 @@ A compact view of public environments. Only mark a project **ONLINE** after conf
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=REPLACE_WITH_USERNAME&hide_border=true&background=030609&ring=3B82F6&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=imanolperalta&hide_border=true&background=030609&ring=3B82F6&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
 </div>
 
 ---
