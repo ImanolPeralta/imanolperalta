@@ -31,15 +31,42 @@ profile:
 
 ## 02 / TECHNOLOGY
 
+
+## 02 / TECHNOLOGY
+
 A practical toolkit for building across the stack.
 
-| DOMAIN | TOOLKIT |
-|:--|:--|
-| **Languages & fundamentals** | JavaScript · TypeScript · HTML · CSS |
-| **Frontend development** | React · Next.js · Tailwind CSS · Sass · Bootstrap |
-| **Backend development** | Node.js · Express · REST APIs · Spring Boot |
-| **Databases** | MongoDB · MySQL · Firebase |
-| **Tools & workflow** | Git · GitHub · VS Code · npm |
+### LANGUAGES & FUNDAMENTALS
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css" height="38" alt="JavaScript, TypeScript, HTML and CSS" />
+</p>
+
+### FRONTEND DEVELOPMENT
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sass,bootstrap" height="38" alt="React, Next.js, Tailwind CSS, Sass and Bootstrap" />
+</p>
+
+### BACKEND DEVELOPMENT
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring" height="38" alt="Node.js, Express and Spring Boot" />
+  <img src="https://img.shields.io/badge/REST_API-0A0F16?style=flat&logo=fastapi&logoColor=67E8F9" height="28" alt="REST APIs" />
+</p>
+
+### DATABASES
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" height="38" alt="MongoDB, MySQL and Firebase" />
+</p>
+
+### TOOLS & WORKFLOW
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,npm" height="38" alt="Git, GitHub, VS Code and npm" />
+</p>
+
 
 ---
 
