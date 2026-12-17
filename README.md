@@ -121,8 +121,8 @@ A compact view of public environments. Only mark a project **ONLINE** after conf
 ## 06 / GITHUB ANALYTICS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imanolperaltaE&show_icons=true&hide_border=true&bg_color=030609&title_color=67E8F9&text_color=94A3B8&icon_color=3B82F6&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imanolperaltaE&layout=compact&hide_border=true&bg_color=030609&title_color=67E8F9&text_color=94A3B8" alt="Most used programming languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=imanolperalta&show_icons=true&hide_border=true&bg_color=030609&title_color=67E8F9&text_color=94A3B8&icon_color=3B82F6&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imanolperalta&layout=compact&hide_border=true&bg_color=030609&title_color=67E8F9&text_color=94A3B8" alt="Most used programming languages" />
 </div>
 
 <div align="center">
