@@ -31,9 +31,6 @@ profile:
 
 ## 02 / TECHNOLOGY
 
-
-## 02 / TECHNOLOGY
-
 A practical toolkit for building across the stack.
 
 ### LANGUAGES & FUNDAMENTALS
